@@ -1,0 +1,7 @@
+* linguist-vendored=false
+*.md linguist-documentation=true
+*.lua linguist-language=Lua linguist-detectable=true
+*.php linguist-language=PHP linguist-detectable=true
+*.py linguist-language=Python linguist-detectable=true
+*.sh linguist-language=Shell linguist-detectable=true
+# h6av-08e0
