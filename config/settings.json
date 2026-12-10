@@ -1,0 +1,15 @@
+{
+  "build": "2ttb-578645",
+  "stack": [
+    "php",
+    "python",
+    "lua"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 741,
+  "rev": "6ak9-389d"
+}
