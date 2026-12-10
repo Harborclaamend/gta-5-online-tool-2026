@@ -1,0 +1,8 @@
+# 2ttb-578645
+*.luac
+.venv/
+.DS_Store
+__pycache__/
+composer.lock
+*.log
+# a2jb-c0d5
