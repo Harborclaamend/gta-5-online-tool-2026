@@ -1,0 +1,4 @@
+# runtime pins for gta-5-online-tool-2026 (2ttb-578645)
+click>=8,<9
+tomli; python_version < '3.11'
+# utez-7757
